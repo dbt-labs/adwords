@@ -1,4 +1,7 @@
-# Google Ads (adwords)
+# [ARCHIVED] Google Ads (adwords)
+
+> _This package has been archived and is no longer maintained._
+
 
 This package models Google Adwords data.
 
